@@ -1,2 +1,3 @@
-# atf-warmup-pilot-01
-Synthetic ACMP staging warmup pilot fixture
+# Tally
+
+Synthetic test app for the ATF AI Challenge staging pilot. Open `index.html` or visit the GitHub Pages site.
